@@ -1,0 +1,12 @@
+{
+  "name": "claude-mod-local-server",
+  "owner": {
+    "name": "Tilotiti"
+  },
+  "plugins": [
+    {
+      "name": "local-server",
+      "source": "./"
+    }
+  ]
+}

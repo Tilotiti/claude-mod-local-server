@@ -4,6 +4,27 @@ The Symfony server (CLI or `php -S`) of the session's folder, above the prompt: 
 Docker services, Messenger workers, logged errors and git state. The mod draws nothing outside a
 Symfony project.
 
+Its sibling, [heroku-pipeline](https://github.com/Tilotiti/claude-mod-heroku-pipeline), shows the
+repository's Heroku pipeline. With both installed, the local server sits above the pipeline, in the
+same style.
+
+## Install
+
+At the prompt of a terminal session:
+
+```
+/plugin install local-server --marketplace Tilotiti/claude-mod-local-server
+```
+
+From a shell:
+
+```bash
+claude plugin install local-server --marketplace Tilotiti/claude-mod-local-server
+```
+
+In the desktop app, where `/plugin` does not run: click + next to the prompt box, then Plugins,
+Add marketplace with `Tilotiti/claude-mod-local-server`, then Add plugin.
+
 ## Start, stop, take over
 
 “Start” wakes Docker Desktop when `bin/server` needs it, runs `bin/server`, then stays on
@@ -21,9 +42,17 @@ prompt box without sending them.
 
 ## Requirements
 
-The Symfony CLI; Docker when the project uses it.
+- macOS (the mod uses `open`, `lsof` and `pgrep`).
+- Claude Code with mods; built and tested on 2.1.331.
+- The Symfony CLI; Docker when the project uses it.
 
 ## What it touches
 
 It reads git, Docker, the processes of your computer and the project's logs. It changes something
 only on your press: start, stop or take over the server.
+
+Links open in Google Chrome, or in the default browser without it.
+
+## License
+
+MIT
